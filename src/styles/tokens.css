@@ -1,0 +1,87 @@
+/* ==========================================================================
+   Liberty Home Construction — Design Tokens (Light Theme)
+   Elegant, professional, sober color palette
+   ========================================================================== */
+
+:root {
+  /* ── Backgrounds (Light) ────────────────────────────────────────────── */
+  --lh-bg-primary: #FFFFFF;
+  --lh-bg-secondary: #F7F8FA;
+  --lh-bg-tertiary: #EEF0F4;
+  --lh-surface-elev: #FFFFFF;
+
+  /* ── Text (Dark for readability) ────────────────────────────────────── */
+  --lh-text-primary: #0F172A;
+  --lh-text-secondary: #334155;
+  --lh-text-muted: #64748B;
+  --lh-text-disabled: #94A3B8;
+
+  /* ── Accent Colors (refined deep blue from logo) ────────────────────── */
+  --lh-accent-cyan: #0066CC;
+  --lh-accent-blue: #1E40AF;
+  --lh-accent-deep: #1E3A5F;
+
+  /* ── Gradients ─────────────────────────────────────────────────────── */
+  --lh-gradient-primary: linear-gradient(135deg, #0066CC 0%, #1E40AF 50%, #1E3A5F 100%);
+  --lh-gradient-glow: radial-gradient(circle, rgba(0, 102, 204, 0.12) 0%, rgba(0, 102, 204, 0) 70%);
+  --lh-gradient-surface: linear-gradient(180deg, rgba(247, 248, 250, 0.9) 0%, rgba(255, 255, 255, 0.95) 100%);
+
+  /* ── State Colors ──────────────────────────────────────────────────── */
+  --lh-success: #059669;
+  --lh-warning: #D97706;
+  --lh-danger: #DC2626;
+  --lh-emergency: #DC2626;
+
+  /* ── Fluid Typography Scale (clamp) ────────────────────────────────── */
+  --lh-text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --lh-text-sm: clamp(0.875rem, 0.85rem + 0.25vw, 1rem);
+  --lh-text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --lh-text-lg: clamp(1.125rem, 1.05rem + 0.5vw, 1.375rem);
+  --lh-text-xl: clamp(1.375rem, 1.25rem + 0.75vw, 1.75rem);
+  --lh-text-2xl: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);
+  --lh-text-3xl: clamp(2.25rem, 1.85rem + 2vw, 3.5rem);
+  --lh-text-4xl: clamp(3rem, 2.4rem + 3vw, 5rem);
+  --lh-text-hero: clamp(3.5rem, 2.5rem + 5vw, 7.5rem);
+
+  /* ── Border Radius ─────────────────────────────────────────────────── */
+  --lh-radius-sm: 6px;
+  --lh-radius-md: 12px;
+  --lh-radius-lg: 16px;
+  --lh-radius-xl: 24px;
+  --lh-radius-pill: 9999px;
+
+  /* ── Shadows (light background optimized) ──────────────────────────── */
+  --lh-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --lh-shadow-md: 0 4px 16px rgba(15, 23, 42, 0.08);
+  --lh-shadow-lg: 0 12px 40px rgba(15, 23, 42, 0.12);
+  --lh-shadow-glow: 0 4px 20px rgba(0, 102, 204, 0.15);
+  --lh-shadow-cta: 0 4px 16px rgba(0, 102, 204, 0.25), 0 1px 4px rgba(0, 102, 204, 0.15);
+
+  /* ── Motion Tokens ─────────────────────────────────────────────────── */
+  --lh-duration-fast: 150ms;
+  --lh-duration-normal: 300ms;
+  --lh-duration-slow: 500ms;
+  --lh-duration-slower: 800ms;
+  --lh-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --lh-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --lh-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-Index Scale ─────────────────────────────────────────────────── */
+  --lh-z-base: 0;
+  --lh-z-dropdown: 50;
+  --lh-z-sticky: 100;
+  --lh-z-header: 200;
+  --lh-z-overlay: 300;
+  --lh-z-modal: 400;
+  --lh-z-toast: 500;
+
+  /* ── Layout ────────────────────────────────────────────────────────── */
+  --lh-header-height: 80px;
+  --lh-mobile-bar-height: 64px;
+  --lh-max-width: 1280px;
+  --lh-max-width-wide: 1440px;
+
+  /* ── Borders (for light theme) ─────────────────────────────────────── */
+  --lh-border-default: #E2E8F0;
+  --lh-border-subtle: #F1F5F9;
+}

@@ -1,0 +1,252 @@
+/* ==========================================================================
+   Liberty Home Construction — Global Animations
+   Keyframes + reduced-motion overrides
+   ========================================================================== */
+
+/* ── Shimmer (CTA buttons) ───────────────────────────────────────────────── */
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* ── Float (particles, decorative) ───────────────────────────────────────── */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* ── Pulse Glow (24/7 indicator, emergency) ──────────────────────────────── */
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(0, 212, 255, 0.4);
+  }
+  50% {
+    opacity: 0.8;
+    box-shadow: 0 0 0 8px rgba(0, 212, 255, 0);
+  }
+}
+
+/* ── Emergency Pulse ─────────────────────────────────────────────────────── */
+@keyframes emergency-pulse {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.5);
+  }
+  50% {
+    opacity: 0.85;
+    box-shadow: 0 0 0 8px rgba(255, 59, 48, 0);
+  }
+}
+
+/* ── Fade In Up (sections entering viewport) ─────────────────────────────── */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Fade In (generic) ───────────────────────────────────────────────────── */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ── Scale In (modals, popovers) ─────────────────────────────────────────── */
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ── Slide From Right (sticky CTA, mascot) ───────────────────────────────── */
+@keyframes slide-from-right {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ── Slide Up (mobile bottom bar) ────────────────────────────────────────── */
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* ── Draw Line (SVG stroke for timeline) ─────────────────────────────────── */
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: var(--line-length, 1000);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ── Spin (loading) ──────────────────────────────────────────────────────── */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ── Skeleton Shimmer ────────────────────────────────────────────────────── */
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* ── Ken Burns (hero video slow zoom) ────────────────────────────────────── */
+@keyframes ken-burns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.08);
+  }
+}
+
+.animate-ken-burns {
+  animation: ken-burns 25s ease-out forwards;
+}
+
+/* ── Utility Classes ─────────────────────────────────────────────────────── */
+.animate-shimmer {
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-emergency-pulse {
+  animation: emergency-pulse 1.5s ease-in-out infinite;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up var(--lh-duration-slow) var(--lh-ease-out) both;
+}
+
+.animate-fade-in {
+  animation: fade-in var(--lh-duration-normal) var(--lh-ease-out) both;
+}
+
+.animate-scale-in {
+  animation: scale-in var(--lh-duration-normal) var(--lh-ease-spring) both;
+}
+
+.animate-slide-from-right {
+  animation: slide-from-right var(--lh-duration-slow) var(--lh-ease-out) both;
+}
+
+.animate-slide-up {
+  animation: slide-up var(--lh-duration-normal) var(--lh-ease-out) both;
+}
+
+.animate-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--lh-bg-tertiary) 0%,
+    var(--lh-surface-elev) 50%,
+    var(--lh-bg-tertiary) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s ease-in-out infinite;
+}
+
+/* ── Reduced Motion ──────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-shimmer,
+  .animate-float,
+  .animate-pulse-glow,
+  .animate-emergency-pulse,
+  .animate-fade-in-up,
+  .animate-fade-in,
+  .animate-scale-in,
+  .animate-slide-from-right,
+  .animate-slide-up,
+  .animate-skeleton,
+  .animate-icon-draw {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ── SVG Icon Stroke Draw ────────────────────────────────────────────────── */
+@keyframes icon-stroke-draw {
+  from {
+    stroke-dashoffset: 200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-icon-draw path,
+.animate-icon-draw line,
+.animate-icon-draw rect,
+.animate-icon-draw circle {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: icon-stroke-draw 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* ── Scrollbar Hide (mobile carousels) ───────────────────────────────────── */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
